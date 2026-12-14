@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>EXAM CHAMPION – Exam Preparation</title>
+<meta name="claude:search" content="EXAM CHAMPION is a bilingual (Hindi/English) exam practice site for Indian competitive exams: MP Police, UP Police, SSC, Railway and Air Force. It has a daily 20-question GK quiz, subject tests, previous-year-style questions, timed mock tests with automatic scoring and a leaderboard. Blue and white design, mobile friendly.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--b:#1d4ed8;--b2:#1e40af;--bg:#f4f7ff;--c:#fff;--t:#0f172a;--m:#64748b;--ok:#16a34a;--no:#dc2626;--bd:#dbe4ff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1220;--c:#131c31;--t:#e8eeff;--m:#9aa8c7;--bd:#25335a;--b:#4f83f0;--b2:#3566d6}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--t);font:16px/1.5 system-ui,-apple-system,"Segoe UI","Noto Sans Devanagari",Roboto,sans-serif}
+header{background:linear-gradient(135deg,#1e3a8a,#1d4ed8);color:#fff;padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.logo{font-weight:800;letter-spacing:.5px;font-size:1.2rem;cursor:pointer}.logo span{color:#fde68a}
+.lang{background:#fff;color:#1d4ed8;border:0;border-radius:20px;padding:6px 14px;font-weight:700;cursor:pointer}
+nav{display:flex;gap:6px;overflow-x:auto;background:var(--c);border-bottom:1px solid var(--bd);padding:8px 10px;position:sticky;top:0;z-index:5}
+nav button{flex:none;border:0;background:none;color:var(--t);padding:8px 14px;border-radius:20px;font:inherit;font-weight:600;cursor:pointer}
+nav button.on{background:var(--b);color:#fff}
+main{max-width:980px;margin:0 auto;padding:16px}
+.hero{background:linear-gradient(135deg,#1e3a8a,#2563eb);color:#fff;border-radius:18px;padding:32px 20px;text-align:center}
+.hero h1{margin:0 0 8px;font-size:clamp(1.6rem,6vw,2.6rem)}.hero p{margin:0 auto 18px;max-width:520px;opacity:.92}
+.btn{background:var(--b);color:#fff;border:0;border-radius:10px;padding:11px 20px;font:inherit;font-weight:700;cursor:pointer}
+.btn:hover{background:var(--b2)}.btn.w{background:#fff;color:#1d4ed8}.btn.g{background:var(--c);color:var(--b);border:1px solid var(--b)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:14px 0}
+.card{background:var(--c);border:1px solid var(--bd);border-radius:14px;padding:16px}
+.card.k{cursor:pointer;text-align:center;font-weight:700}.card.k:hover{border-color:var(--b);transform:translateY(-2px)}
+.card .ic{font-size:2rem}.card small,.muted{color:var(--m);font-weight:400}
+h2{margin:18px 0 6px;color:var(--b)}
+.opt{display:block;width:100%;text-align:left;background:var(--c);color:var(--t);border:2px solid var(--bd);border-radius:10px;padding:12px;margin:8px 0;font:inherit;cursor:pointer}
+.opt.sel{border-color:var(--b);background:rgba(37,99,235,.12)}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.tm{background:var(--b);color:#fff;border-radius:20px;padding:4px 14px;font-weight:700;font-variant-numeric:tabular-nums}.tm.low{background:var(--no)}
+.prog{height:6px;background:var(--bd);border-radius:6px;overflow:hidden;margin:10px 0}.prog i{display:block;height:100%;background:var(--b)}
+.score{font-size:3rem;font-weight:800;color:var(--b);text-align:center}
+table{width:100%;border-collapse:collapse}td,th{padding:10px 6px;border-bottom:1px solid var(--bd);text-align:left}
+input,select{font:inherit;padding:10px;border-radius:10px;border:1px solid var(--bd);background:var(--c);color:var(--t)}
+.ok{color:var(--ok)}.no{color:var(--no)}.row{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+footer{text-align:center;color:var(--m);padding:24px 12px;font-size:.85rem}
+</style></head>
+<body>
+<header><div class="logo" onclick="go('home')">🏆 EXAM <span>CHAMPION</span></div><button class="lang" id="lb" onclick="setLang()">हिन्दी</button></header>
+<nav id="nav"></nav>
+<main id="app"></main>
+<footer id="ft"></footer>
+<script>
+const L={en:{home:"Home",daily:"Daily Quiz",subj:"Subject Tests",pyq:"Previous Year",mock:"Mock Test",board:"Leaderboard",h1:"Crack Your Exam with Confidence",h2:"Free practice for MP Police, UP Police, SSC, Railway & Air Force. Daily quizzes, mock tests and rankings.",start:"Start Now",exams:"Choose Your Exam",feat:"Features",f1:"Daily 20 GK Quiz",f2:"Subject-wise Tests",f3:"Previous Year Questions",f4:"Timed Mock Tests",f5:"Auto Score & Leaderboard",f6:"Hindi & English",dd:"Today's 20-question GK quiz. A fresh set every day.",sd:"Pick a subject and test yourself.",pd:"Practice sets modelled on each exam's pattern (original questions). Choose exam and year.",md:"Full-length timed test with negative marking (−0.25).",year:"Year",all:"All",qs:"questions",min:"min",begin:"Begin",prev:"Previous",next:"Next",submit:"Submit",left:"Time left",score:"Your Score",corr:"Correct",wrong:"Wrong",skip:"Skipped",name:"Your name",save:"Save to Leaderboard",saved:"Saved ✓",rev:"Review Answers",you:"You",ans:"Answer",none:"Not attempted",rank:"Rank",pts:"Score",test:"Test",gk:"General Knowledge",math:"Mathematics",reas:"Reasoning",sci:"General Science",nt:"No time limit",sure:"Submit the test now?",demo:"sample",note:"All questions are original practice material. Marking: +1 correct, −0.25 wrong.",lg:"Leaderboard (this device)",home2:"Back to Home",mt:"Mock Test"},
+hi:{home:"होम",daily:"दैनिक क्विज़",subj:"विषयवार टेस्ट",pyq:"पिछले वर्ष",mock:"मॉक टेस्ट",board:"लीडरबोर्ड",h1:"पूरे आत्मविश्वास से परीक्षा पास करें",h2:"एमपी पुलिस, यूपी पुलिस, SSC, रेलवे और वायु सेना के लिए मुफ़्त अभ्यास। दैनिक क्विज़, मॉक टेस्ट और रैंकिंग।",start:"अभी शुरू करें",exams:"अपनी परीक्षा चुनें",feat:"विशेषताएँ",f1:"दैनिक 20 GK क्विज़",f2:"विषयवार टेस्ट",f3:"पिछले वर्ष के प्रश्न",f4:"समयबद्ध मॉक टेस्ट",f5:"स्वचालित स्कोर व लीडरबोर्ड",f6:"हिन्दी व अंग्रेज़ी",dd:"आज का 20 प्रश्नों का GK क्विज़। हर दिन नया सेट।",sd:"विषय चुनें और खुद को परखें।",pd:"प्रत्येक परीक्षा के पैटर्न पर आधारित अभ्यास सेट (मौलिक प्रश्न)। परीक्षा और वर्ष चुनें।",md:"पूर्ण-लंबाई समयबद्ध टेस्ट, नेगेटिव मार्किंग (−0.25)।",year:"वर्ष",all:"सभी",qs:"प्रश्न",min:"मिनट",begin:"शुरू करें",prev:"पिछला",next:"अगला",submit:"जमा करें",left:"शेष समय",score:"आपका स्कोर",corr:"सही",wrong:"गलत",skip:"छोड़े गए",name:"आपका नाम",save:"लीडरबोर्ड में सेव करें",saved:"सेव हो गया ✓",rev:"उत्तर देखें",you:"आपका",ans:"सही उत्तर",none:"प्रयास नहीं किया",rank:"रैंक",pts:"स्कोर",test:"टेस्ट",gk:"सामान्य ज्ञान",math:"गणित",reas:"रीज़निंग",sci:"सामान्य विज्ञान",nt:"समय सीमा नहीं",sure:"क्या अभी टेस्ट जमा करें?",demo:"नमूना",note:"सभी प्रश्न मौलिक अभ्यास सामग्री हैं। अंकन: सही +1, गलत −0.25।",lg:"लीडरबोर्ड (इस डिवाइस पर)",home2:"होम पर जाएँ",mt:"मॉक टेस्ट"}};
+const EX=[["MP Police|एमपी पुलिस","👮"],["UP Police|यूपी पुलिस","🚔"],["SSC|एसएससी","📝"],["Railway|रेलवे","🚆"],["Air Force|वायु सेना","✈️"]];
+const R=[
+["gk","Capital of Madhya Pradesh?|मध्य प्रदेश की राजधानी कौन सी है?",["Bhopal|भोपाल","Indore|इंदौर","Gwalior|ग्वालियर","Jabalpur|जबलपुर"],0],
+["gk","Who wrote India's national anthem?|भारत का राष्ट्रगान किसने लिखा?",["Rabindranath Tagore|रवीन्द्रनाथ टैगोर","Bankim Chandra Chatterjee|बंकिमचंद्र चटर्जी","Sarojini Naidu|सरोजिनी नायडू","Iqbal|इकबाल"],0],
+["gk","Which is the largest Indian state by area?|क्षेत्रफल में भारत का सबसे बड़ा राज्य कौन सा है?",["Rajasthan|राजस्थान","Madhya Pradesh|मध्य प्रदेश","Maharashtra|महाराष्ट्र","Uttar Pradesh|उत्तर प्रदेश"],0],
+["gk","Right to Equality is guaranteed under which Article?|समता का अधिकार किस अनुच्छेद में है?",["Article 14|अनुच्छेद 14","Article 19|अनुच्छेद 19","Article 21|अनुच्छेद 21","Article 32|अनुच्छेद 32"],0],
+["gk","The river Narmada originates from?|नर्मदा नदी का उद्गम कहाँ से है?",["Amarkantak|अमरकंटक","Nashik|नासिक","Mahabaleshwar|महाबलेश्वर","Gangotri|गंगोत्री"],0],
+["gk","Who was India's first woman Prime Minister?|भारत की पहली महिला प्रधानमंत्री कौन थीं?",["Indira Gandhi|इंदिरा गांधी","Sarojini Naidu|सरोजिनी नायडू","Pratibha Patil|प्रतिभा पाटिल","Sushma Swaraj|सुषमा स्वराज"],0],
+["gk","Indian Air Force Day is celebrated on?|भारतीय वायु सेना दिवस कब मनाया जाता है?",["8 October|8 अक्टूबर","15 January|15 जनवरी","16 December|16 दिसंबर","15 August|15 अगस्त"],0],
+["gk","The Taj Mahal is located in which city?|ताजमहल किस शहर में स्थित है?",["Agra|आगरा","Lucknow|लखनऊ","Delhi|दिल्ली","Jaipur|जयपुर"],0],
+["gk","India's first passenger train ran between?|भारत की पहली यात्री ट्रेन किनके बीच चली?",["Bombay–Thane|बॉम्बे–ठाणे","Delhi–Agra|दिल्ली–आगरा","Madras–Arakkonam|मद्रास–अरक्कोणम","Howrah–Hooghly|हावड़ा–हुगली"],0],
+["gk","Capital of Uttar Pradesh?|उत्तर प्रदेश की राजधानी?",["Lucknow|लखनऊ","Kanpur|कानपुर","Prayagraj|प्रयागराज","Varanasi|वाराणसी"],0],
+["gk","Who chaired the Drafting Committee of the Constitution?|संविधान प्रारूप समिति के अध्यक्ष कौन थे?",["Dr. B.R. Ambedkar|डॉ. बी.आर. अंबेडकर","Dr. Rajendra Prasad|डॉ. राजेन्द्र प्रसाद","Jawaharlal Nehru|जवाहरलाल नेहरू","Sardar Patel|सरदार पटेल"],0],
+["gk","Which is the longest river flowing in India?|भारत में बहने वाली सबसे लंबी नदी कौन सी है?",["Ganga|गंगा","Yamuna|यमुना","Godavari|गोदावरी","Narmada|नर्मदा"],0],
+["math","15% of 200 is?|200 का 15% कितना है?",["20","25","30","35"],2],
+["math","LCM of 12 and 18?|12 और 18 का ल.स.प. क्या है?",["24","36","48","72"],1],
+["math","Square root of 144?|144 का वर्गमूल?",["11","12","13","14"],1],
+["math","Simple interest on ₹1000 at 10% for 2 years?|₹1000 पर 10% से 2 वर्ष का साधारण ब्याज?",["₹100","₹150","₹200","₹220"],2],
+["math","Average of 10, 20, 30, 40, 50?|10, 20, 30, 40, 50 का औसत?",["25","30","35","40"],1],
+["math","A 100 m train crosses a pole in 10 s. Speed?|100 मी. की ट्रेन खंभे को 10 से. में पार करती है। चाल?",["30 km/h|30 किमी/घं","36 km/h|36 किमी/घं","40 km/h|40 किमी/घं","45 km/h|45 किमी/घं"],1],
+["math","Cost price ₹80, selling price ₹100. Profit %?|क्रय मूल्य ₹80, विक्रय मूल्य ₹100। लाभ %?",["20%","25%","30%","15%"],1],
+["math","Divide 40 in ratio 3:5. Larger part?|40 को 3:5 में बाँटें। बड़ा भाग?",["15","20","25","30"],2],
+["math","Distance at 60 km/h in 2.5 hours?|60 किमी/घं पर 2.5 घंटे में दूरी?",["120 km|120 किमी","150 km|150 किमी","160 km|160 किमी","180 km|180 किमी"],1],
+["reas","Next: 2, 4, 8, 16, ?|अगली संख्या: 2, 4, 8, 16, ?",["24","30","32","36"],2],
+["reas","Odd one out|बेमेल चुनें",["Apple|सेब","Mango|आम","Potato|आलू","Banana|केला"],2],
+["reas","Next: A, C, E, G, ?|अगला: A, C, E, G, ?",["H","I","J","K"],1],
+["reas","Walk 5 km North then 5 km East. Direction from start?|5 किमी उत्तर फिर 5 किमी पूर्व चले। शुरुआत से दिशा?",["North-East|उत्तर-पूर्व","South-East|दक्षिण-पूर्व","North-West|उत्तर-पश्चिम","East|पूर्व"],0],
+["reas","Ravi says, 'He is the son of my mother's only son.' Who is he to Ravi?|रवि: 'वह मेरी माँ के इकलौते पुत्र का बेटा है।' वह रवि का कौन है?",["Son|पुत्र","Brother|भाई","Father|पिता","Uncle|चाचा"],0],
+["reas","Angle between clock hands at 3:00?|3:00 बजे घड़ी की सुइयों के बीच कोण?",["60°","90°","120°","180°"],1],
+["reas","Next: 5, 10, 20, 40, ?|अगली: 5, 10, 20, 40, ?",["60","70","80","100"],2],
+["reas","Today is Monday. Day after 10 days?|आज सोमवार है। 10 दिन बाद कौन सा दिन?",["Wednesday|बुधवार","Thursday|गुरुवार","Friday|शुक्रवार","Tuesday|मंगलवार"],1],
+["sci","Chemical formula of water?|पानी का रासायनिक सूत्र?",["H2O","CO2","O2","NaCl"],0],
+["sci","SI unit of force?|बल का SI मात्रक?",["Joule|जूल","Newton|न्यूटन","Watt|वाट","Pascal|पास्कल"],1],
+["sci","Vitamin produced with sunlight?|सूर्य के प्रकाश से बनने वाला विटामिन?",["A","B12","C","D"],3],
+["sci","Powerhouse of the cell?|कोशिका का ऊर्जा-गृह?",["Nucleus|केन्द्रक","Mitochondria|माइटोकॉन्ड्रिया","Ribosome|राइबोसोम","Golgi body|गॉल्जी काय"],1],
+["sci","Which planet is called the Red Planet?|लाल ग्रह किसे कहते हैं?",["Venus|शुक्र","Jupiter|बृहस्पति","Mars|मंगल","Mercury|बुध"],2],
+["sci","Hardest natural substance?|सबसे कठोर प्राकृतिक पदार्थ?",["Iron|लोहा","Diamond|हीरा","Quartz|क्वार्ट्ज़","Gold|सोना"],1],
+["sci","Number of bones in an adult human body?|वयस्क मानव शरीर में हड्डियों की संख्या?",["186","206","226","256"],1],
+["sci","Most abundant gas in air?|वायु में सबसे अधिक गैस?",["Oxygen|ऑक्सीजन","Nitrogen|नाइट्रोजन","Carbon dioxide|कार्बन डाइऑक्साइड","Argon|आर्गन"],1]];
+const B=R.map((r,i)=>({s:r[0],q:r[1],o:r[2],a:r[3],e:i%5,y:2019+i%6}));
+let lang='en',view='home',S=null,pe=0,py=0,mk={};
+const t=k=>L[lang][k]||k,p=s=>{const a=String(s).split('|');return lang=='hi'&&a[1]?a[1]:a[0]};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const $=id=>document.getElementById(id);
+function store(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem(k));localStorage.setItem(k,JSON.stringify(v))}catch(e){if(v===undefined)return mk[k];mk[k]=v}}
+function rng(seed){return()=>{seed|=0;seed=seed+0x6D2B79F5|0;let x=Math.imul(seed^seed>>>15,1|seed);x=x+Math.imul(x^x>>>7,61|x)^x;return((x^x>>>14)>>>0)/4294967296}}
+function shuf(a,r=Math.random){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function setLang(){lang=lang=='en'?'hi':'en';document.documentElement.lang=lang;$('lb').textContent=lang=='en'?'हिन्दी':'English';nav();if(view!='quiz'&&view!='result')render();else if(view=='quiz')drawQ()}
+function nav(){const v=['home','daily','subj','pyq','mock','board'];$('nav').innerHTML=v.map(x=>`<button class="${view==x?'on':''}" onclick="go('${x}')">${t(x)}</button>`).join('');$('ft').textContent='© 2026 EXAM CHAMPION · '+t('note')}
+function go(v){if(S&&S.tick){clearInterval(S.tick);S.tick=null}view=v;nav();render();scrollTo(0,0)}
+function render(){const f={home,daily,subj,pyq,mock,board,result}[view];$('app').innerHTML=f?f():''}
+function home(){return`<div class="hero"><h1>${t('h1')}</h1><p>${t('h2')}</p><button class="btn w" onclick="go('daily')">${t('start')} →</button></div>
+<h2>${t('exams')}</h2><div class="grid">${EX.map((e,i)=>`<div class="card k" onclick="pe=${i};go('pyq')"><div class="ic">${e[1]}</div>${p(e[0])}</div>`).join('')}</div>
+<h2>${t('feat')}</h2><div class="grid">${[['📅','f1','daily'],['📚','f2','subj'],['🗂️','f3','pyq'],['⏱️','f4','mock'],['🏅','f5','board'],['🌐','f6','home']].map(f=>`<div class="card k" onclick="go('${f[2]}')"><div class="ic">${f[0]}</div>${t(f[1])}</div>`).join('')}</div>`}
+function daily(){const d=new Date().toISOString().slice(0,10);return`<h2>📅 ${t('daily')}</h2><div class="card"><p>${t('dd')}</p><p class="muted">${d} · 20 ${t('qs')} · 15 ${t('min')}</p><button class="btn" onclick="startDaily()">${t('begin')}</button></div>`}
+function startDaily(){const d=new Date().toISOString().slice(0,10);const seed=+d.replace(/-/g,'');start(t('daily')+' '+d,shuf(B,rng(seed)).slice(0,20),900)}
+function subj(){return`<h2>📚 ${t('subj')}</h2><p class="muted">${t('sd')}</p><div class="grid">${['gk','math','reas','sci'].map(s=>{const n=B.filter(q=>q.s==s).length;return`<div class="card k" onclick="startSubj('${s}')"><div class="ic">${{gk:'🌍',math:'➗',reas:'🧩',sci:'🔬'}[s]}</div>${t(s)}<br><small>${n} ${t('qs')} · ${n} ${t('min')}</small></div>`}).join('')}</div>`}
+function startSubj(s){const q=shuf(B.filter(x=>x.s==s));start(t(s),q,q.length*60)}
+function pyq(){const ys=[...new Set(B.map(q=>q.y))].sort();const n=B.filter(q=>q.e==pe&&(!py||q.y==py)).length;
+return`<h2>🗂️ ${t('pyq')}</h2><p class="muted">${t('pd')}</p><div class="row">${EX.map((e,i)=>`<button class="btn ${pe==i?'':'g'}" onclick="pe=${i};render()">${p(e[0])}</button>`).join('')}</div>
+<div class="row"><select onchange="py=+this.value;render()"><option value="0">${t('year')}: ${t('all')}</option>${ys.map(y=>`<option ${py==y?'selected':''}>${y}</option>`).join('')}</select></div>
+<div class="card"><b>${p(EX[pe][0])} ${py||''}</b><p class="muted">${n} ${t('qs')} · ${t('nt')}</p><button class="btn" ${n?'':'disabled'} onclick="startPyq()">${t('begin')}</button></div>`}
+function startPyq(){start(p(EX[pe][0])+' '+(py||t('all')),shuf(B.filter(q=>q.e==pe&&(!py||q.y==py))),0)}
+function mock(){return`<h2>⏱️ ${t('mock')}</h2><p class="muted">${t('md')}</p><div class="grid">${EX.map((e,i)=>`<div class="card k" onclick="startMock(${i})"><div class="ic">${e[1]}</div>${p(e[0])}<br><small>25 ${t('qs')} · 20 ${t('min')}</small></div>`).join('')}</div>`}
+function startMock(i){start(p(EX[i][0])+' '+t('mt'),shuf(B).slice(0,25),1200)}
+function board(){let b=store('ec_board')||[];const seed=[['Aarav',18.5],['Priya',17.25],['Rohit',15],['Sneha',14.5]].map(x=>({n:x[0],s:x[1],t:'—',demo:1}));
+const all=b.concat(seed).sort((a,b)=>b.s-a.s).slice(0,15);
+return`<h2>🏅 ${t('lg')}</h2><div class="card" style="overflow-x:auto"><table><tr><th>${t('rank')}</th><th>${t('name')}</th><th>${t('test')}</th><th>${t('pts')}</th></tr>${all.map((x,i)=>`<tr><td>${i<3?['🥇','🥈','🥉'][i]:i+1}</td><td>${esc(x.n)}${x.demo?` <small class="muted">(${t('demo')})</small>`:''}</td><td>${esc(x.t)}</td><td><b>${x.s}</b></td></tr>`).join('')}</table></div>`}
+function start(title,qs,secs){S={title,qs,ans:qs.map(()=>-1),i:0,secs,end:secs?Date.now()+secs*1000:0};view='quiz';nav();$('app').innerHTML='<div id="qz"></div>';drawQ();if(secs)S.tick=setInterval(tick,500);scrollTo(0,0)}
+function fmt(s){return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')}
+function tick(){const s=Math.max(0,Math.ceil((S.end-Date.now())/1000)),e=$('tm');if(e){e.textContent=fmt(s);e.classList.toggle('low',s<60)}if(s<=0)finish()}
+function drawQ(){if(!S)return;const q=S.qs[S.i],n=S.qs.length;
+$('qz').innerHTML=`<div class="bar"><b>${esc(S.title)}</b><span class="tm" id="tm">${S.secs?fmt(Math.max(0,Math.ceil((S.end-Date.now())/1000))):'∞'}</span></div>
+<div class="prog"><i style="width:${(S.i+1)/n*100}%"></i></div><div class="card"><p class="muted">${S.i+1} / ${n}</p><h3 style="margin-top:0">${esc(p(q.q))}</h3>
+${q.o.map((o,k)=>`<button class="opt ${S.ans[S.i]==k?'sel':''}" onclick="pick(${k})">${'ABCD'[k]}. ${esc(p(o))}</button>`).join('')}
+<div class="bar"><button class="btn g" ${S.i?'':'disabled'} onclick="S.i--;drawQ()">← ${t('prev')}</button>${S.i<n-1?`<button class="btn" onclick="S.i++;drawQ()">${t('next')} →</button>`:`<button class="btn" onclick="if(confirm(t('sure')))finish()">${t('submit')} ✓</button>`}</div></div>
+<div class="row">${S.qs.map((_,k)=>`<button class="opt" style="width:42px;padding:6px;text-align:center;margin:2px;${k==S.i?'border-color:var(--b)':''}${S.ans[k]>=0?';background:rgba(37,99,235,.18)':''}" onclick="S.i=${k};drawQ()">${k+1}</button>`).join('')}</div>`}
+function pick(k){S.ans[S.i]=S.ans[S.i]==k?-1:k;drawQ()}
+function finish(){if(!S)return;clearInterval(S.tick);S.tick=null;let c=0,w=0,s=0;S.qs.forEach((q,i)=>{if(S.ans[i]<0)s++;else if(S.ans[i]==q.a)c++;else w++});S.c=c;S.w=w;S.s=s;S.sc=Math.round((c-w*.25)*100)/100;S.saved=0;view='result';nav();render();scrollTo(0,0)}
+function result(){const n=S.qs.length,pc=Math.max(0,Math.round(S.sc/n*100));
+return`<h2>${t('score')}</h2><div class="card"><div class="score">${S.sc} / ${n}</div><p style="text-align:center" class="muted">${pc}% · ${esc(S.title)}</p>
+<div class="grid"><div class="card ok"><b>${S.c}</b> ${t('corr')}</div><div class="card no"><b>${S.w}</b> ${t('wrong')}</div><div class="card"><b>${S.s}</b> ${t('skip')}</div></div>
+<div class="row"><input id="nm" placeholder="${t('name')}" value="${esc(store('ec_name')||'')}" maxlength="20"><button class="btn" id="sv" onclick="saveS()">${t('save')}</button></div>
+<div class="row"><button class="btn g" onclick="go('home')">${t('home2')}</button></div></div>
+<h2>${t('rev')}</h2>${S.qs.map((q,i)=>{const a=S.ans[i];return`<div class="card" style="margin:8px 0"><b>${i+1}. ${esc(p(q.q))}</b><br>${a<0?`<span class="muted">${t('none')}</span>`:`<span class="${a==q.a?'ok':'no'}">${t('you')}: ${esc(p(q.o[a]))}</span>`}<br><span class="ok">${t('ans')}: ${esc(p(q.o[q.a]))}</span></div>`}).join('')}`}
+function saveS(){const n=($('nm').value||'').trim();if(!n||S.saved)return;S.saved=1;store('ec_name',n);const b=store('ec_board')||[];b.push({n,s:S.sc,t:S.title});store('ec_board',b);$('sv').textContent=t('saved');$('sv').disabled=true}
+nav();render();
+</script></body></html>
